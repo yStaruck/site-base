@@ -75,7 +75,29 @@
       </div>
     </section>
 
-    <!-- CONTACT_SECTION -->
+    <section class="section section--alt" id="contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <h2 class="section__title" id="contato-titulo">Contato</h2>
+        <p>Envie uma mensagem e respondo o mais rápido possível.</p>
+        <!-- Replace the action with your form backend (Formspree, Getform, API route...). -->
+        <form class="form" id="form-contato" action="https://formspree.io/f/SEU_ID" method="post" novalidate>
+          <div>
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required>
+          </div>
+          <div>
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+          </div>
+          <button class="btn" type="submit">Enviar</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
