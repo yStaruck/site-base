@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+*.swp
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Node (only if you add tooling later)
+node_modules/
+npm-debug.log*
+
+# Vercel
+.vercel/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Lighthouse reports
+lighthouse-report*/
+*.report.html
+*.report.json
