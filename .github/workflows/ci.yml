@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4.2.2
+
+      - name: Basic HTML sanity (lang attribute, no tabs)
+        run: |
+          status=0
+          for f in $(find . -name '*.html' -not -path './.git/*'); do
+            grep -q '<html lang=' "$f" || { echo "::error file=$f::missing lang attribute"; status=1; }
+            if grep -nP '\t' "$f" >/dev/null; then echo "::error file=$f::tab characters found"; status=1; fi
+          done
+          exit $status
+
+      - name: Check local links
+        uses: lycheeverse/lychee-action@v2.4.0
+        with:
+          args: --offline --no-progress --include-fragments './**/*.html'
+          fail: true
