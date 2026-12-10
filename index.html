@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nome do Site | Slogan curto</title>
+  <meta name="description" content="Descrição de até 160 caracteres para os resultados de busca.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="canonical" href="https://exemplo.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nome do Site">
+  <meta property="og:description" content="Descrição curta do site.">
+  <meta property="og:url" content="https://exemplo.com/">
+
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/base.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="/">Nome do Site</a>
+      <nav class="nav" aria-label="Principal">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+          Menu
+        </button>
+        <ul class="nav__list" id="menu">
+          <li><a href="#recursos">Recursos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container">
+        <h1>Uma frase forte que explica o valor do site</h1>
+        <p>Subtítulo curto que reforça a promessa e leva o visitante a agir.</p>
+        <a class="btn" href="#contato">Fale comigo</a>
+        <a class="btn btn--ghost" href="#recursos">Saiba mais</a>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="recursos" aria-labelledby="recursos-titulo">
+      <div class="container">
+        <h2 class="section__title" id="recursos-titulo">Recursos</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Rápido</h3>
+            <p>Sem build e sem dependências: carrega em milissegundos.</p>
+          </article>
+          <article class="card">
+            <h3>Acessível</h3>
+            <p>Navegação por teclado, contraste e semântica corretos.</p>
+          </article>
+          <article class="card">
+            <h3>Fácil de editar</h3>
+            <p>Cores e fontes em um único arquivo de variáveis.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container">
+        <h2 class="section__title" id="sobre-titulo">Sobre</h2>
+        <p>Escreva aqui quem você é, o que faz e por que o visitante deve confiar.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT_SECTION -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="ano">2026</span> Nome do Site. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
