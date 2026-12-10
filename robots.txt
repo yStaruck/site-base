@@ -1,0 +1,5 @@
+# Replace the domain before publishing.
+User-agent: *
+Allow: /
+
+Sitemap: https://exemplo.com/sitemap.xml
